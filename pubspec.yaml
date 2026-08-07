@@ -1,8 +1,8 @@
 name: global_search_bar
 description: A highly customizable, generic search bar package for Flutter supporting network debounce, local filtering, search history, and text highlighting.
 version: 1.0.0
-homepage: https://github.com/IsmailMagdy/global_search_bar
-repository: https://github.com/IsmailMagdy/global_search_bar
+homepage: https://github.com/Ismail-Magdy/global_search_bar
+repository: https://github.com/Ismail-Magdy/global_search_bar
 issue_tracker: https://github.com/IsmailMagdy/global_search_bar/issues
 
 environment:

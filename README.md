@@ -31,7 +31,7 @@ Add the package to your project:
 
 ```yaml
 dependencies:
-  global_search_bar: ^1.0.0
+  global_search_bar: ^1.0.1
 ```
 
 Then install packages:
@@ -212,12 +212,6 @@ Almost every part of the widget can be customized.
 - Hive
 - SharedPreferences
 - Any asynchronous data source
-
----
-
-## Preview
-
-![Global Search Bar Demo](doc/demo.gif)
 
 ```
 +-----------------------------+
